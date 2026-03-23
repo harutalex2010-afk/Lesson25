@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: lessons
+
+datasource:
+  url: jdbc:postgresql://localhost:5432/test
+  username: postgres
+  password: 12345
+  jpa:
+    hibernate:
+      ddl_auto: update
+      show_sql: true
+      sql:
+        init:
+          mode: always
